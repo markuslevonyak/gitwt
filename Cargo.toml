@@ -6,6 +6,7 @@ license = "MIT"
 description = "Initialize or clone a Git repository into the bare + worktrees layout"
 repository = "https://github.com/markuslevonyak/gitwt"
 readme = "README.md"
+exclude = ["/local/"]
 
 [dependencies]
 clap = { version = "4.6.10", default-features = false, features = [
